@@ -19,12 +19,12 @@ Horas en hora de Lima. «Agotado a las» = primera captura en la que la ruta lle
 
 | Ruta | Aforo | Disponibles (última) | Última captura | Agotado a las |
 |---|---|---|---|---|
-| Ruta 1-A: Montaña Machupicchu | 50 | 50 | 19/12 10:26 | — |
-| Ruta 1-B: Terraza superior | 100 | 98 | 19/12 10:26 | — |
-| Ruta 2-A: Clásico Diseñada | 600 | 521 | 19/12 10:26 | — |
-| Ruta 2-B: Terraza Inferior | 100 | 91 | 19/12 10:26 | — |
-| Ruta 3-A: Montaña Waynapicchu | 50 | 44 | 19/12 10:26 | — |
-| Ruta 3-B: Realeza diseñada | 100 | 98 | 19/12 10:26 | — |
+| Ruta 1-A: Montaña Machupicchu | 50 | 50 | 19/12 14:15 | — |
+| Ruta 1-B: Terraza superior | 100 | 98 | 19/12 14:15 | — |
+| Ruta 2-A: Clásico Diseñada | 600 | 421 | 19/12 14:15 | — |
+| Ruta 2-B: Terraza Inferior | 100 | 83 | 19/12 14:15 | — |
+| Ruta 3-A: Montaña Waynapicchu | 50 | 43 | 19/12 14:15 | — |
+| Ruta 3-B: Realeza diseñada | 100 | 96 | 19/12 14:15 | — |
 
 ### 2026-12-19
 
